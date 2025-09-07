@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>chat chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f0f0f0;
+    }
+
+    .main-content {
+      padding: 20px;
+      height: 200vh;
+    }
+
+    .chat-popup {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+
+      width: 350px;
+      height: 500px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 1000;
+    }
+
+    .chat-header {
+      background-color: #f7a79b;
+      color: #333;
+      padding: 10px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    .chat-header .avatar {
+      width: 30px;
+      height: 30px;
+    }
+
+    .chat-body {
+      background-color: #a4d8f1;
+      flex-grow: 1;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .message {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      max-width: 80%;
+    }
+
+    .message .avatar {
+      width: 30px;
+      height: 30px;
+    }
+
+    .message .text {
+      padding: 10px 15px;
+      border-radius: 18px;
+      color: #333;
+    }
+
+    .message.received {
+      align-self: flex-start;
+    }
+
+    .message.received .text {
+      background-color: #f7a79b;
+      border-bottom-left-radius: 4px;
+    }
+
+    .message.sent {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+    }
+
+    .message.sent .text {
+      background-color: #f8e47f;
+      border-bottom-right-radius: 4px;
+    }
+
+    .chat-footer {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+    }
+
+    .chat-footer input {
+      flex-grow: 1;
+      border: none;
+      outline: none;
+      padding: 8px;
+      font-size: 16px;
+    }
+
+    .send-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+    }
+  </style>
+  <body>
+    <div class="chat-popup">
+      <div class="chat-header">
+        <span>Andy Codecamp</span>
+        <img
+          src="https://images.icon-icons.com/208/PNG/256/man1-256_24796.png"
+          alt="Avatar"
+          class="avatar"
+        />
+      </div>
+      <div class="chat-body">
+        <div class="message received">
+          <img
+            src="https://images.icon-icons.com/208/PNG/256/man1-256_24796.png"
+            alt="Avatar"
+            class="avatar"
+          />
+          <div class="text">Hello, Bobby</div>
+        </div>
+        <div class="message sent">
+          <div class="text">Hi, Andy</div>
+          <img
+            src="https://cdn-icons-png.freepik.com/256/14819/14819474.png?semt=ais_white_label"
+            alt="Avatar"
+            class="avatar"
+          />
+        </div>
+        <div class="message sent">
+          <div class="text">How are you?</div>
+          <img
+            src="https://cdn-icons-png.freepik.com/256/14819/14819474.png?semt=ais_white_label"
+            alt="Avatar"
+            class="avatar"
+          />
+        </div>
+      </div>
+      <div class="chat-footer">
+        <input type="text" placeholder="Enter.." />
+        <button class="send-btn">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z"
+              fill="#555"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
